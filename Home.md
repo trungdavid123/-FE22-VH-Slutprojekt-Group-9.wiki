@@ -17,13 +17,6 @@ A customer named Emma required you to create a message board that everyone can c
 6. The website has to have responsive design and dark mode
 7. Product has to have a favicon 
 
-### Our works 
-1. Header Menu -> Ali 
-2. Upload board -> Trung 
-3. Comments section -> Sarah 
-4. Responsive Design -> Trung 
-5. JS features -> MJ 
- 
 ***
 
 **Our design**: 
