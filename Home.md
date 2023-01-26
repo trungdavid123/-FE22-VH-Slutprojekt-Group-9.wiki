@@ -26,9 +26,12 @@ A customer named Emma required you to create a message board that everyone can c
  
 ***
 
-
-_Contributor:_ Alrik: 2 PR, Felix: 1 PR, Anna: 1PR, Kyung: 1 PR, Leon: 1 PR, Viktor: 1PR.
-
 **Our design**: 
 https://www.figma.com/file/ykRwl1gwDuNFGDJHca5kJR/Comment-Board-App?node-id=0%3A1&t=P7OvIlmGUSYBX8JN-1
+
+***
+
+
+> _Contributor:_ Alrik: 2 PR, Felix: 1 PR, Anna: 1PR, Kyung: 1 PR, Leon: 1 PR, Viktor: 1PR, Anton: 1PR
+
 
