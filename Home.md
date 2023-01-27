@@ -25,6 +25,6 @@ https://www.figma.com/file/ykRwl1gwDuNFGDJHca5kJR/Comment-Board-App?node-id=0%3A
 ***
 
 
-> _Contributor:_ Alrik: 2 PR, Felix: 1 PR, Anna: 1PR, Kyung: 1 PR, Leon: 1 PR, Viktor: 1PR, Anton S: 1PR
+> _Contributor:_ Alrik: 2 PR, Felix: 1 PR, Anna: 1PR, Kyung: 1 PR, Leon: 1 PR, Viktor: 1PR, Anton S: 1PR, Austin: 1PR
 
 
