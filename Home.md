@@ -27,7 +27,7 @@ https://www.figma.com/file/ykRwl1gwDuNFGDJHca5kJR/Comment-Board-App?node-id=0%3A
 
 > _Contributor:_ Alrik: 2 PR, Felix: 1 PR, Anna: 1PR, Kyung: 1 PR, Leon: 1 PR, MGritt: 1PR, Anton S: 1PR, Austin: 1PR;
 1.  Sarah sends features to Alrik (2 features), Sarah sends features to Maja (2 features);
-2. Ali sends features to Maja (2 features), Ali sends features to Eddie (2 features);
+2. Ali sends features to Maja (3 features);
 3. MJ sends features to Felix (3 features);
 
 
