@@ -8,6 +8,12 @@
 ## User story
 A customer named Emma required you to create a message board that everyone can come in and post their status and she wants to assure that the website is rendering well on all screen sizes and resolutions while ensuring good usability.
 
+## Our Works 
+1. Sarah: HMTL, CSS, Responsive Design
+2. Ali: HMTL, CSS 
+3. MJ: HTML, CSS, Animation 
+4. Design, JS
+
 ### Our main missions
 1. Each member will be contributing to other's group at least one time. 
 2. The leader will assign 3 features from other's group to our project. 
