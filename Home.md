@@ -9,7 +9,7 @@
 A customer named Emma required you to create a message board that everyone can come in and post their status and she wants to assure that the website is rendering well on all screen sizes and resolutions while ensuring good usability.
 
 ## Our Works 
-1. Sarah: HMTL, CSS, Responsive Design
+1. Sarah: HMTL, CSS, Responsive Design, Dark-mode
 2. Ali: HMTL, CSS 
 3. MJ: HTML, CSS, Animation 
 4. Trung: Design, JS
