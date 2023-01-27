@@ -12,7 +12,7 @@ A customer named Emma required you to create a message board that everyone can c
 1. Sarah: HMTL, CSS, Responsive Design
 2. Ali: HMTL, CSS 
 3. MJ: HTML, CSS, Animation 
-4. Design, JS
+4. Trung: Design, JS
 
 ### Our main missions
 1. Each member will be contributing to other's group at least one time. 
